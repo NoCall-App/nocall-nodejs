@@ -4,7 +4,7 @@
   "description": "Node.js client for the NoCall API: phone number lookup, spam call and SMS scam checks.",
   "homepage": "https://nocall.io",
   "repository": { "type": "git", "url": "git+https://github.com/NoCall-App/nocall-nodejs.git" },
-  "license": "UNLICENSED",
+  "license": "MIT",
   "type": "module",
   "exports": { ".": { "types": "./src/index.d.ts", "default": "./src/index.js" } },
   "types": "./src/index.d.ts",
